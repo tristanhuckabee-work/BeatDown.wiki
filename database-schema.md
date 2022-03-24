@@ -13,4 +13,49 @@
 | facebookLink  | varchar        | |
 | createdAt     | timestamp      | not null         |
 | updatedAt     | timestamp      | not null         |
-## 
+## Song
+| column name   | datatype       | details          |
+|---------------|----------------|------------------|
+| id            | int            | pk, not null     |
+| artistId      | int            | not null         |
+| title | varchar | not null |
+| musicFile | varchar | not null|
+| waveFile | varchar | not null |
+| createdAt     | timestamp      | not null         |
+| updatedAt     | timestamp      | not null         |
+## Playlist
+| column name   | datatype       | details          |
+|---------------|----------------|------------------|
+| id            | int            | pk, not null     |
+| createdAt     | timestamp      | not null         |
+| updatedAt     | timestamp      | not null         |
+
+| column name   | datatype       | details          |
+|---------------|----------------|------------------|
+| id            | int            | pk, not null     |
+| createdAt     | timestamp      | not null         |
+| updatedAt     | timestamp      | not null         |
+
+| column name   | datatype       | details          |
+|---------------|----------------|------------------|
+| id            | int            | pk, not null     |
+| createdAt     | timestamp      | not null         |
+| updatedAt     | timestamp      | not null         |
+
+| column name   | datatype       | details          |
+|---------------|----------------|------------------|
+| id            | int            | pk, not null     |
+| createdAt     | timestamp      | not null         |
+| updatedAt     | timestamp      | not null         |
+
+| column name   | datatype       | details          |
+|---------------|----------------|------------------|
+| id            | int            | pk, not null     |
+| createdAt     | timestamp      | not null         |
+| updatedAt     | timestamp      | not null         |
+
+| column name   | datatype       | details          |
+|---------------|----------------|------------------|
+| id            | int            | pk, not null     |
+| createdAt     | timestamp      | not null         |
+| updatedAt     | timestamp      | not null         |
