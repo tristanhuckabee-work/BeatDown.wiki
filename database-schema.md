@@ -23,7 +23,7 @@
 | waveFile | varchar | unique, not null |
 | createdAt     | timestamp      | not null         |
 | updatedAt     | timestamp      | not null         |
-`artistId` references User.id
+- `artistId` references User.id
 ## Playlist
 | column name   | datatype       | details          |
 |---------------|----------------|------------------|
@@ -31,7 +31,7 @@
 |userId|int|not null|
 | createdAt     | timestamp      | not null         |
 | updatedAt     | timestamp      | not null         |
-`userId` references User.id
+- `userId` references User.id
 ## PlaylistJoin
 | column name   | datatype       | details          |
 |---------------|----------------|------------------|
@@ -40,29 +40,35 @@
 |songId|int|not null|
 | createdAt     | timestamp      | not null         |
 | updatedAt     | timestamp      | not null         |
-`playlistId` references Playlist.id
-`songId` references Song.id
-## 
+- `playlistId` references Playlist.id
+- `songId` references Song.id
+## Like
 | column name   | datatype       | details          |
 |---------------|----------------|------------------|
 | id            | int            | pk, not null     |
+|userId|int|not null|
+|songId|int|not null|
 | createdAt     | timestamp      | not null         |
 | updatedAt     | timestamp      | not null         |
-
+- `userId` references User.id
+- `songId` references Song.id
+## Comment
 | column name   | datatype       | details          |
 |---------------|----------------|------------------|
 | id            | int            | pk, not null     |
+|userId|int|not null|
+|songId|int|not null|
 | createdAt     | timestamp      | not null         |
 | updatedAt     | timestamp      | not null         |
-
+- `userId` references User.id
+- `songId` references Song.id
+## Follow
 | column name   | datatype       | details          |
 |---------------|----------------|------------------|
 | id            | int            | pk, not null     |
+|followerId|int|not null|
+|followedId|int|not null|
 | createdAt     | timestamp      | not null         |
 | updatedAt     | timestamp      | not null         |
-
-| column name   | datatype       | details          |
-|---------------|----------------|------------------|
-| id            | int            | pk, not null     |
-| createdAt     | timestamp      | not null         |
-| updatedAt     | timestamp      | not null         |
+- `followerId` references User.id
+- `followedId` references User.id
