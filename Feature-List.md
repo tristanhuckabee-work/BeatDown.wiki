@@ -1,6 +1,6 @@
 ## User Auth
 - Users can sign up, log in, and log out.
-- Users can use a `Demo User` to try the site.
+- Users can use a 'Demo User' to try the site.
 - Users can't access beyond the splash-page without logging in.
 - Logged-in users are directed to the home page.
 - Logged-out users are directed to the splash-page.
