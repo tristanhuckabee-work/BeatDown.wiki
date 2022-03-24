@@ -1,4 +1,4 @@
-## New Account Creation, Log In, Log Out, and Demo User
+## User Authorization & Authentication
 - Users can sign up, log in, and log out.
 - Users can use a `Demo User` to try the site.
 - Users can't access beyond the splash-page without logging in.
