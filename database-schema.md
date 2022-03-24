@@ -19,23 +19,30 @@
 | id            | int            | pk, not null     |
 | artistId      | int            | not null         |
 | title | varchar | not null |
-| musicFile | varchar | not null|
-| waveFile | varchar | not null |
+| musicFile | varchar | unique, not null|
+| waveFile | varchar | unique, not null |
 | createdAt     | timestamp      | not null         |
 | updatedAt     | timestamp      | not null         |
+`artistId` references User.id
 ## Playlist
 | column name   | datatype       | details          |
 |---------------|----------------|------------------|
 | id            | int            | pk, not null     |
+|userId|int|not null|
 | createdAt     | timestamp      | not null         |
 | updatedAt     | timestamp      | not null         |
-
+`userId` references User.id
+## PlaylistJoin
 | column name   | datatype       | details          |
 |---------------|----------------|------------------|
 | id            | int            | pk, not null     |
+|playlistLid|int|not null|
+|songId|int|not null|
 | createdAt     | timestamp      | not null         |
 | updatedAt     | timestamp      | not null         |
-
+`playlistId` references Playlist.id
+`songId` references Song.id
+## 
 | column name   | datatype       | details          |
 |---------------|----------------|------------------|
 | id            | int            | pk, not null     |
