@@ -5,9 +5,3 @@ A website where users can upload music files, listen to other users' music, foll
 List of features needed for the MVP, minimum viable product.
 ## [Database Schema](https://github.com/tristanhuckabee-work/testing-beatDown/wiki/database-schema)
 PostgreSQL schema of the database
-## [API Documentation](https://github.com/tristanhuckabee-work/testing-beatDown/wiki/api-documentation)
-???
-## [Front-End Routes](https://github.com/tristanhuckabee-work/testing-beatDown/wiki/front-end-routes)
-???
-## [User Stories](https://github.com/tristanhuckabee-work/testing-beatDown/wiki/user-stories)
-The expected experience of a User of BeatDown
