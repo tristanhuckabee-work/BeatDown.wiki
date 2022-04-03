@@ -4,7 +4,7 @@
 -  Comments CRUD
 - Playlists CRUD
 - Likes CRD
-- Bonus Features
+## Bonus Features
 - User Pages
 - Wave Forms
 - Continuous Play
