@@ -1,6 +1,6 @@
 ![BeatDown Schema](https://user-images.githubusercontent.com/87467157/160015538-cb326633-d088-425a-bfb4-8452b9c6380b.png)
 
-![Schema Link](https://dbdiagram.io/d/622690d461d06e6eadbc4ebe)
+[Schema Link](https://dbdiagram.io/d/622690d461d06e6eadbc4ebe)
 
 ## User
 | column Name   | data type      | details          |
