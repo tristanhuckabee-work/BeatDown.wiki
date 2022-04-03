@@ -1,9 +1,9 @@
 - Music Player
   - Required and not considered a feature
--  Songs CRUD - Required
--  Comments CRUD
-- Playlists CRUD
+- Songs CRUD - Required
+- Comments CRUD
 - Likes CRD
+- Playlists CRUD
 ## Bonus Features
 - User Pages
 - Wave Forms
