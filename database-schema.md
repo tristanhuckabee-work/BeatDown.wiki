@@ -31,6 +31,7 @@
 |---------------|----------------|------------------|
 | id            | int            | pk, not null     |
 |userId|int|not null|
+| name | varchar(30) | not null |
 | createdAt     | timestamp      | not null         |
 | updatedAt     | timestamp      | not null         |
 - `userId` references User.id
@@ -60,6 +61,7 @@
 | id            | int            | pk, not null     |
 |userId|int|not null|
 |songId|int|not null|
+|content|varchar|not null|
 | createdAt     | timestamp      | not null         |
 | updatedAt     | timestamp      | not null         |
 - `userId` references User.id
