@@ -1,4 +1,4 @@
-![BeatDown Schema](https://user-images.githubusercontent.com/87467157/160015538-cb326633-d088-425a-bfb4-8452b9c6380b.png)
+![BeatDown Schema](https://user-images.githubusercontent.com/87467157/161570590-9a6ffbe9-f75d-4bd2-8d0a-2c83baff757e.png)
 
 [Schema Link](https://dbdiagram.io/d/622690d461d06e6eadbc4ebe)
 
